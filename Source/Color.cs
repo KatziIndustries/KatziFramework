@@ -1,3 +1,5 @@
+using Katzi.Drip;
+
 namespace Katzi.Framework;
 
 public struct Color
@@ -22,6 +24,8 @@ public struct Color
         B = b;
         A = a;
     }
+
+    public static implicit operator Color(Kolor kolor) => new(kolor.R, kolor.G, kolor.B, kolor.A);
 
     public static readonly Color White = new(255, 255, 255, 255);
     public static readonly Color Black = new(0, 0, 0, 255);
