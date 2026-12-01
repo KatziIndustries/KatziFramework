@@ -11,7 +11,6 @@ dotnet add package KatziFramework
 ## Examples
 This example creates a basic window and renders a red rectangle in the middle of it
 ```
-using SDL3;
 using Katzi.Framework;
 
 KatziFramework.Init();
@@ -22,7 +21,7 @@ Renderer renderer = new(window);
 bool running = true;
 while (running)
 {
-    while (Smash.PollEvent(out IEvent? e))
+    while (KatziFramework.PollEvent(out IEvent? e))
     {
         switch (e)
         {

@@ -1,4 +1,3 @@
-using System.Diagnostics.Tracing;
 using System.Numerics;
 using SDL3;
 

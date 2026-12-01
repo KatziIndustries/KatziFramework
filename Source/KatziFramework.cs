@@ -51,6 +51,17 @@ public static class KatziFramework
         }
     }
 
+    public static bool PollEvent(out IEvent? e)
+    {
+        bool result = SDL.PollEvent(out SDL.Event ew);
+        e = EventDispatcher.Dispatch(ew);
+
+        if (e != null)
+            Input.Event(e);
+
+        return result;
+    }
+
     public static void Quit()
     {
         SDL.Quit();

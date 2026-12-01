@@ -19,18 +19,12 @@
     <PackageProjectUrl>https://github.com/KatziIndustries/KatziFramework</PackageProjectUrl>
     <RepositoryUrl>https://github.com/KatziIndustries/KatziFramework.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-<<<<<<< HEAD:SmashFramework.csproj
-    <Description>A simple framework for making games/graphical applications built on top of SDL3</Description>
-=======
     <Description>A fork of the SmashFramework with better integration into the *Katzi ecosystem*</Description>
-    <IsAotCompatible>true</IsAotCompatible>
->>>>>>> main:KatziFramework.csproj
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
   </PropertyGroup>
 
   <ItemGroup>
-<<<<<<< HEAD:SmashFramework.csproj
 	  <PackageReference Include="SDL3-CS" Version="3.4.20" />
 			
 	  <PackageReference Include="SDL3-CS.Linux" Version="3.4.20" />
@@ -44,13 +38,8 @@
 	  <PackageReference Include="SDL3-CS.MacOS" Version="3.4.20" />
 	  <PackageReference Include="SDL3-CS.MacOS.Image" Version="3.4.8.1" />
 	  <PackageReference Include="SDL3-CS.MacOS.TTF" Version="3.2.2.15" />
-=======
+			
 	  <PackageReference Include="KatziError.Net" Version="1.0.3" />
-	  <PackageReference Include="SDL3-CS" Version="3.4.20"></PackageReference>
-	  <PackageReference Include="SDL3-CS.Native" Version="3.4.2" />
-	  <PackageReference Include="SDL3-CS.Native.Image" Version="3.5.0" />
-	  <PackageReference Include="SDL3-CS.Native.TTF" Version="3.3.0" />
->>>>>>> main:KatziFramework.csproj
   </ItemGroup>
 
   <ItemGroup>

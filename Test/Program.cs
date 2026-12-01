@@ -1,4 +1,3 @@
-using SDL3;
 using Katzi.Framework;
 
 KatziFramework.Init();
@@ -9,11 +8,13 @@ Renderer renderer = new(window);
 bool running = true;
 while (running)
 {
-    while (SDL.PollEvent(out SDL.Event e))
+    while (KatziFramework.PollEvent(out IEvent? e))
     {
-        if (e.Type == (uint)SDL.EventType.Quit)
+        switch (e)
         {
-            running = false;
+            case QuitEvent:
+                running = false;
+                break;
         }
     }
 

@@ -1,4 +1,4 @@
-namespace SmashFramework;
+namespace Katzi.Framework;
 
 [Flags]
 public enum Keycode : uint
