@@ -1,5 +1,6 @@
 using SDL3;
-using SmashFramework;
+
+namespace Katzi.Framework;
 
 namespace SmashFramework;
 

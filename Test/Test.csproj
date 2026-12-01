@@ -17,7 +17,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../SmashFramework.csproj" />
+    <ProjectReference Include="../KatziFramework.csproj" />
   </ItemGroup>
 
 </Project>

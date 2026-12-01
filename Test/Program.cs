@@ -1,20 +1,19 @@
-using SmashFramework;
+using SDL3;
+using Katzi.Framework;
 
-Smash.Init();
+KatziFramework.Init();
 
-Window window = new("SmashFramework example", 800, 600, WindowFlag.Resizable);
+Window window = new("KatziFramework example", 800, 600, WindowFlag.Resizable);
 Renderer renderer = new(window);
 
 bool running = true;
 while (running)
 {
-    while (Smash.PollEvent(out IEvent? e))
+    while (SDL.PollEvent(out SDL.Event e))
     {
-        switch (e)
+        if (e.Type == (uint)SDL.EventType.Quit)
         {
-            case QuitEvent:
-                running = false;
-                break;
+            running = false;
         }
     }
 
@@ -29,4 +28,4 @@ while (running)
     renderer.Present();
 }
 
-Smash.Quit();
+KatziFramework.Quit();
