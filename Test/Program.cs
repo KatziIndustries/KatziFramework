@@ -1,14 +1,14 @@
-using SmashFramework;
+using Katzi.Framework;
 
-Smash.Init();
+KatziFramework.Init();
 
-Window window = new("SmashFramework example", 800, 600, WindowFlag.Resizable);
+Window window = new("KatziFramework example", 800, 600, WindowFlag.Resizable);
 Renderer renderer = new(window);
 
 bool running = true;
 while (running)
 {
-    while (Smash.PollEvent(out IEvent? e))
+    while (KatziFramework.PollEvent(out IEvent? e))
     {
         switch (e)
         {
@@ -29,4 +29,4 @@ while (running)
     renderer.Present();
 }
 
-Smash.Quit();
+KatziFramework.Quit();
