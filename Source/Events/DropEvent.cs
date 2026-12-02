@@ -1,7 +1,6 @@
-using System.Runtime.InteropServices;
 using SDL3;
 
-namespace SmashFramework;
+namespace Katzi.Framework;
 
 public readonly struct DropEvent : IEvent
 {
