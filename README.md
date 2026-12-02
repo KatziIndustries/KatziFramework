@@ -1,27 +1,27 @@
-# SmashFramework
+# KatziFramework
 
-A simple framework for making games/graphical applications built on top of SDL3
+A fork of the SmashFramework with better integration into the *Katzi ecosystem*
 
 ## Adding to your project
-The SmashFramework is available on NuGet and can be installed using:
+The KatziFramework is available on NuGet and can be installed using:
 ```
-dotnet add package SmashFramework
+dotnet add package KatziFramework
 ```
 
 ## Examples
 This example creates a basic window and renders a red rectangle in the middle of it
 ```
-using SmashFramework;
+using Katzi.Framework;
 
-Smash.Init();
+KatziFramework.Init();
 
-Window window = new("SmashFramework example", 800, 600, WindowFlag.Resizable);
+Window window = new("KatziFramework example", 800, 600, WindowFlag.Resizable);
 Renderer renderer = new(window);
 
 bool running = true;
 while (running)
 {
-    while (Smash.PollEvent(out IEvent? e))
+    while (KatziFramework.PollEvent(out IEvent? e))
     {
         switch (e)
         {
@@ -42,5 +42,5 @@ while (running)
     renderer.Present();
 }
 
-Smash.Quit();
+KatziFramework.Quit();
 ```

@@ -1,4 +1,4 @@
-namespace SmashFramework;
+namespace Katzi.Framework;
 
 /// <summary>
 /// The types of events that can be delivered.

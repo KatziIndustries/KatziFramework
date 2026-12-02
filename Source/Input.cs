@@ -1,8 +1,7 @@
-using System.Diagnostics.Tracing;
 using System.Numerics;
 using SDL3;
 
-namespace SmashFramework;
+namespace Katzi.Framework;
 
 public static class Input
 {
