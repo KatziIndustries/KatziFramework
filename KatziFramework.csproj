@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsAotCompatible>true</IsAotCompatible>
+    
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>KatziFramework</PackageId>
+    <Authors>AaronoLW</Authors>
+    <Version>3.0.1</Version>
+    <Copyright>Copyright 2026 AaronoLW</Copyright>
+    <PackageProjectUrl>https://github.com/KatziIndustries/KatziFramework</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/KatziIndustries/KatziFramework.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Description>A fork of the SmashFramework with better integration into the *Katzi ecosystem*</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="KatziDrip" Version="1.1.3" />
+	  <PackageReference Include="SDL3-CS" Version="3.4.20" />
+			
+	  <PackageReference Include="SDL3-CS.Linux" Version="3.4.20" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.Linux.Image" Version="3.4.8.1" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.Linux.TTF" Version="3.2.2.15" ExcludeAssets="native" />
+			
+	  <PackageReference Include="SDL3-CS.Windows" Version="3.4.20" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.Windows.Image" Version="3.4.8.1" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.Windows.TTF" Version="3.2.2.15" ExcludeAssets="native" />
+			
+	  <PackageReference Include="SDL3-CS.MacOS" Version="3.4.20" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.MacOS.Image" Version="3.4.8.1" ExcludeAssets="native" />
+	  <PackageReference Include="SDL3-CS.MacOS.TTF" Version="3.2.2.15" ExcludeAssets="native" />
+			
+	  <PackageReference Include="KatziError.Net" Version="1.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Test/**" />
+  </ItemGroup>
+  
+</Project>
