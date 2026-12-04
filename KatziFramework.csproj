@@ -38,7 +38,7 @@
 			
 	  <PackageReference Include="SDL3-CS.MacOS" Version="3.4.20" ExcludeAssets="native" />
 	  <PackageReference Include="SDL3-CS.MacOS.Image" Version="3.4.8.1" ExcludeAssets="native" />
-	  <PackageReference Include="SDL3-CS.MacOS.TTF" Version="3.2.2.15" ExcludeAssets="native"t  />
+	  <PackageReference Include="SDL3-CS.MacOS.TTF" Version="3.2.2.15" ExcludeAssets="native"  />
 			
 	  <PackageReference Include="KatziError.Net" Version="1.0.3" />
   </ItemGroup>
