@@ -14,7 +14,7 @@
   <PropertyGroup>
     <PackageId>KatziFramework</PackageId>
     <Authors>AaronoLW</Authors>
-    <Version>3.0.4</Version>
+    <Version>3.0.5</Version>
     <Copyright>Copyright 2026 AaronoLW</Copyright>
     <PackageProjectUrl>https://github.com/KatziIndustries/KatziFramework</PackageProjectUrl>
     <RepositoryUrl>https://github.com/KatziIndustries/KatziFramework.git</RepositoryUrl>
