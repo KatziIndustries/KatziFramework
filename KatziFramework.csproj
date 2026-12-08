@@ -27,7 +27,7 @@
   <ItemGroup>
 	<PackageReference Include="KatziDrip" Version="1.1.3" />
 	<PackageReference Include="SDL3-CS" Version="3.4.20" />
-	<PackageReference Include="KatziError.Net" Version="2.0.4" />		
+	<PackageReference Include="KatziError.Net" Version="1.0.4" />		
 	
 	<PackageReference Include="SDL3-CS.Linux" Version="3.4.20" />
 	<PackageReference Include="SDL3-CS.Linux.Image" Version="3.4.8.1" />
